@@ -1,0 +1,9 @@
+C:\Bases\PlantillasPanel\PlantillasPanel\bin\Release\net48\Plantillas.dll
+C:\Bases\PlantillasPanel\PlantillasPanel\bin\Release\net48\Plantillas.pdb
+C:\Bases\PlantillasPanel\PlantillasPanel\obj\Release\net48\Plantillas.csproj.AssemblyReference.cache
+C:\Bases\PlantillasPanel\PlantillasPanel\obj\Release\net48\Plantillas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Bases\PlantillasPanel\PlantillasPanel\obj\Release\net48\Plantillas.AssemblyInfoInputs.cache
+C:\Bases\PlantillasPanel\PlantillasPanel\obj\Release\net48\Plantillas.AssemblyInfo.cs
+C:\Bases\PlantillasPanel\PlantillasPanel\obj\Release\net48\Plantillas.csproj.CoreCompileInputs.cache
+C:\Bases\PlantillasPanel\PlantillasPanel\obj\Release\net48\Plantillas.dll
+C:\Bases\PlantillasPanel\PlantillasPanel\obj\Release\net48\Plantillas.pdb
