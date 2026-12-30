@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/RFygnQKXgw=",
+  "success": true,
+  "projectFilePath": "C:\\Proyectos\\Dise-oPrendasAutomatico\\C#\\PlantillasPanel_etapa14\\PlantillasPanel\\Plantillas.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\gisel\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\gisel\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
