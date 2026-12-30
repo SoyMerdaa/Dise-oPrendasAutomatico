@@ -1,0 +1,5 @@
+Cintura se ve en modo buzo
+
+Centro ce cintura no se ve en modo campera pero si en modo buzo
+
+Arruga de capucha no desaparece cuando capucha desaparece
