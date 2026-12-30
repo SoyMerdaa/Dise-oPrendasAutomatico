@@ -1,0 +1,26 @@
+COMPILAR E INSTALAR
+1. Instalar el SDK de .NET (o Visual Studio Community con "desarrollo de escritorio .NET").
+2. En esta carpeta:  dotnet build -c Release
+3. Crear  C:\Program Files\Corel\<tu versión>\Programs64\Addons\Plantillas  (pide administrador)
+4. Copiar ahí: bin\Release\net48\Plantillas.dll, AppUI.xslt, UserUI.xslt y CorelDrw.addon
+5. Abrir Corel > Ventana > Ventanas acoplables > Plantillas
+Los .cdr se buscan en C:\Bases\ (igual que en el VBA).
+Para recompilar, cerrá Corel antes (bloquea la DLL).
+
+ETAPAS
+[x] 1. Panel, insertar plantilla, color del pecho
+[x] 2. Patrones: galería, insertar, voltear, colores (falta probar en Corel)
+[x] 3. Mangas y líneas (falta probar en Corel)
+[x] 4. Cuello (falta probar en Corel)
+[x] 5. Objetos del patrón y guardar/restaurar estado (falta probar en Corel)
+[x] 6. Pestañas y diseño igual al VBA (falta compilar y probar en Corel)
+[x] 7. Pestañas por plantilla, capucha, cuentagotas, vista en vivo (falta compilar y probar en Corel)
+[x] 8. Nuevo aspecto; lista por Pecho / Mangas en camperas (provisorio, por posición)
+[x] 9. Patrones de campera: Patron_MD_F/D/PD y Patron_MI_F/D/PI van en Chomba_MD_* y Chomba_MI_*
+[x] 10. Las piezas sin contenedor o fuera de lugar quedan en la hoja con aviso
+[x] 11. Informe de cada pieza al colocar un patrón (diagnóstico)
+[x] 12. Corrige piezas que terminan en el PowerClip del bolsillo
+[x] 13. Contenedores anidados dentro de otro PowerClip (mangas en el bolsillo)
+[x] 14. Colocación solo con AddToPowerClip
+Capuchas: C:\Bases\Capuchas\*.cdr
+[x] 15. Sin "Copiar estructura"; buzo/campera, cierre/botones y colores (falta compilar y probar)
