@@ -1,0 +1,10 @@
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\bin\Release\net48\Plantillas.dll
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\bin\Release\net48\Plantillas.pdb
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.csproj.AssemblyReference.cache
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.AssemblyInfoInputs.cache
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.AssemblyInfo.cs
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.csproj.CoreCompileInputs.cache
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.sourcelink.json
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.dll
+C:\Proyectos\Dise-oPrendasAutomatico\C#\PlantillasPanel_etapa7\PlantillasPanel\obj\Release\net48\Plantillas.pdb
